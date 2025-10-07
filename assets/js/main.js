@@ -2,3 +2,13 @@
 // Scrivi un programma che stampi i numeri da 1 a 100,
 // ma per i multipli di 3 stampi “Fizz” al posto del numero e per i multipli di 5 stampi Buzz.
 // Per i numeri che sono sia multipli di 3 che di 5 stampi FizzBuzz.
+
+// 1. Creo un ciclo continuo che vada da 1 a 100
+
+// - SE il numero che stai stampando è multiplo di 3 e di 5 stampa "FizzBuzz"
+
+// - ALTRIMENTI SE il numero che stai stampando è solo multiplo di 3 stampa "fizz" al posto del numero
+
+// - ALTRIMENTI SE il numero che stai stampando è solo multiplo di 5 stampa "Buzz" al posto del numero 
+
+// - ALTRIMENTI stampa il numero
